@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "插件兼容医生",
+    "description": "只读扫描 DSH 插件兼容性；仅在用户批准后停用没有更新兼容版本的插件包。",
+    "detail": "detail/DETAIL.zh.md"
+  }
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Plugin Compat Doctor">
+  <defs>
+    <linearGradient id="bg" x1="18" y1="12" x2="112" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <path d="M64 18 101 32v27c0 25-15 43-37 52C42 102 27 84 27 59V32z" fill="#ffffff" opacity=".96"/>
+  <path d="M43 65h15l5-12 9 24 6-12h12" fill="none" stroke="#0f766e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="43" cy="65" r="4" fill="#1e3a8a"/>
+  <circle cx="90" cy="65" r="4" fill="#1e3a8a"/>
+</svg>

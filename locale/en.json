@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Plugin Compat Doctor",
+    "description": "Read-only DSH plugin compatibility scan with approval-gated disabling of bundles that have no newer compatible release.",
+    "detail": "detail/DETAIL.md"
+  }
+}

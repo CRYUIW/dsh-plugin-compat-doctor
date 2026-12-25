@@ -1,0 +1,4 @@
+- insert:
+    - id: plugin-compat-doctor
+      name: dsh-plugin-compat-doctor
+      config: {}

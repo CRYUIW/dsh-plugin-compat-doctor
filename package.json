@@ -1,0 +1,64 @@
+{
+  "name": "dsh-plugin-compat-doctor",
+  "version": "0.1.0",
+  "description": "Read-only DeepSeek Harness plugin compatibility doctor with approval-gated disabling of bundles that have no newer compatible release.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CRYUIW/dsh-plugin-compat-doctor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CRYUIW/dsh-plugin-compat-doctor/issues"
+  },
+  "homepage": "https://github.com/CRYUIW/dsh-plugin-compat-doctor#readme",
+  "main": "./index.js",
+  "icon": "./icon.svg",
+  "engines": {
+    "dsh": ">=0.3.0-rc.5 <0.4.0",
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-app-boot": ">=0.3.0-rc.5 <0.4.0",
+    "@deepseek-ai/dsh-sandbox": ">=0.3.0-rc.5 <0.4.0",
+    "@deepseek-ai/dsh-tools": ">=0.3.0-rc.5 <0.4.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib/*.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "detail/*.md",
+    "icon.svg",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "plugin",
+    "compatibility",
+    "diagnostics",
+    "doctor",
+    "workbuddy"
+  ]
+}
